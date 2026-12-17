@@ -13,7 +13,7 @@ describe('RNBackgroundUploadExample', () => {
 
   it('should load the app', async () => {
     await expect(element(by.id('main_screen'))).toBeVisible();
-  }, 60000);
+  });
 
   it('should handle a 502 request', async () => {
     await element(by.id('5_sec_delay_button')).tap();
@@ -22,7 +22,7 @@ describe('RNBackgroundUploadExample', () => {
     await waitFor(element(by.id('5_sec_delay_completed')))
       .toBeVisible()
       .withTimeout(30000);
-  }, 60000);
+  });
 
   it('should handle a 200 request', async () => {
     await element(by.id('10_sec_delay_button')).tap();
@@ -31,7 +31,7 @@ describe('RNBackgroundUploadExample', () => {
     await waitFor(element(by.id('10_sec_delay_completed')))
       .toBeVisible()
       .withTimeout(40000);
-  }, 60000);
+  });
 
   it('should cancel a 10sec upload', async () => {
     await expect(uploadIdText('none')).toBeVisible();
@@ -53,5 +53,5 @@ describe('RNBackgroundUploadExample', () => {
     await delay(12000);
 
     await expect(element(by.id('10_sec_delay_completed'))).not.toBeVisible();
-  }, 90000);
+  });
 });
