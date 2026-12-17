@@ -1,4 +1,4 @@
-# Lint on 1st CI. The Android and iOS example builds stay on GitHub Actions.
+# Lint on 1st CI. The iOS test (iOS.yml) stays on GitHub Actions.
 runner: pool
 on:
   push: [master]
