@@ -42,7 +42,7 @@
     "path": "^0.12.7",
     "react-test-renderer": "18.1.0",
     "sanitize-filename": "^1.6.3",
-    "uuid": "^9.0.0"
+    "uuid": "^14.0.0"
   },
   "jest": {
     "preset": "react-native",
