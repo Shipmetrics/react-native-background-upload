@@ -1,0 +1,11 @@
+# Lint on 1st CI. The iOS test (iOS.yml) stays on GitHub Actions.
+runner: pool
+on:
+  push: [master]
+  pull_request:
+
+jobs:
+  lint:
+    cache:
+      - { path: node_modules, key: [yarn.lock, package.json] }
+    steps: [yarn install --frozen-lockfile, yarn lint:ci]
