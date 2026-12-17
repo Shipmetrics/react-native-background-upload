@@ -31,7 +31,7 @@
     "babel-jest": "^26.6.3",
     "child_process": "^1.0.2",
     "content-type": "^1.0.4",
-    "detox": "^19.12.5",
+    "detox": "^20.51.4",
     "eslint": "^7.32.0",
     "express": "^4.20.0",
     "fs": "^0.0.1-security",
@@ -54,12 +54,16 @@
     ]
   },
   "detox": {
-    "test-runner": "jest",
-    "runnerConfig": "e2e/config.json",
-    "specs": "e2e",
-    "behavior": {
-      "init": {
-        "exposeGlobals": true
+    "testRunner": {
+      "args": {
+        "$0": "jest",
+        "config": "e2e/jest.config.js",
+        "_": [
+          "e2e"
+        ]
+      },
+      "jest": {
+        "setupTimeout": 300000
       }
     },
     "apps": {
