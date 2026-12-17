@@ -1,11 +1,11 @@
 const fs = require('fs-extra');
 const { execSync } = require('child_process');
-const detox = require('detox');
+const { globalSetup: detoxGlobalSetup } = require('detox/runners/jest');
 
 async function globalSetup() {
   const config = resolveSelectedConfiguration() || {};
   downloadTestButlerAPKIfNeeded(config);
-  await detox.globalInit();
+  await detoxGlobalSetup();
 }
 
 function downloadTestButlerAPKIfNeeded(config) {

@@ -20,7 +20,7 @@ if [ -z "${UDID:-}" ]; then
 fi
 echo "Simulator: $NAME ($UDID)"
 
-# Detox 19 resolves the simulator through .detoxrc.js, by this UDID.
+# Detox 20 resolves the simulator through .detoxrc.js, by this UDID.
 export DETOX_IOS_UDID="$UDID"
 
 boot() {
